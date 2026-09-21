@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = E:\university3\ORIP\lab1\dvc_remote_storage
