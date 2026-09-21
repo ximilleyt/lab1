@@ -1,0 +1,5 @@
+﻿venv/
+mlflow.db
+mlflow_artifacts/
+__pycache__/
+plots/
